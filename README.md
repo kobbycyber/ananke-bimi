@@ -42,4 +42,5 @@ npx cf deploy     # manual deploy; run `npx cf auth login` once first
 
 ## History
 
+- **18 Dec 2026:** the first Git build needed a one-off `npx cf deploy --force`, because the Worker had last been uploaded through the API. The normal deploy command is `npx cf deploy`, which refuses to overwrite changes made outside this repo. If a build ever stops with that conflict, someone edited the Worker in the dashboard: copy their change into this repo instead of forcing.
 - **18 Dec 2026:** first deployed through Cloudflare's direct-upload API, then moved to this repo with `cf` and Workers Builds. Archived on the Wayback Machine the same day; that capture starts the 12-month logo-use record needed for a BIMI Common Mark Certificate.
